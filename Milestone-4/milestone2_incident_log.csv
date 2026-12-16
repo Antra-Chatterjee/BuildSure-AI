@@ -1,0 +1,12 @@
+Worker,Alert,Severity,Confidence (%),Status,Note,Logged At,Inspection
+Worker 4,Possible missing safety vest,Medium,87.0,Open,,2026-12-04 19:27:14,Sunlit Construction Site Team.png
+Worker 1,Possible missing safety vest,Medium,85.0,Open,,2026-12-04 19:27:14,Sunlit Construction Site Team.png
+Worker 3,Possible missing safety vest,Medium,79.2,Open,,2026-12-04 19:27:14,Sunlit Construction Site Team.png
+Worker 4,Possible missing hard hat,High,78.1,Open,,2026-12-04 19:27:14,Sunlit Construction Site Team.png
+Worker 1,Possible missing hard hat,High,71.3,Open,,2026-12-04 19:27:14,Sunlit Construction Site Team.png
+Worker 4,Possible missing safety vest,Medium,90.0,Open,,2026-12-04 19:29:27,risk_sites1.png
+Worker 2,Possible missing hard hat,High,81.1,Open,,2026-12-04 19:29:27,risk_sites1.png
+Worker 2,Possible missing safety vest,Medium,77.3,Open,,2026-12-04 19:29:27,risk_sites1.png
+Worker 3,Possible missing hard hat,High,76.9,Open,,2026-12-04 19:29:27,risk_sites1.png
+Worker 4,Possible missing hard hat,High,75.7,Open,,2026-12-04 19:29:27,risk_sites1.png
+Worker 3,Possible missing safety vest,Medium,74.7,Open,,2026-12-04 19:29:27,risk_sites1.png
