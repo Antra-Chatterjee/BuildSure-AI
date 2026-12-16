@@ -1,0 +1,9 @@
+Date and Time,Image,People Detected,Missing Helmets,Missing Vests,Total Risks,Risk Score,Risk Level
+04-12-2026 09:00,risk_sites1.png,4,3,3,6,70,MEDIUM
+05-12-2026 10:15,Sunlit Construction Site Team.png,4,2,3,5,76,MEDIUM
+06-12-2026 11:00,worker1.jpg,6,7,5,12,38,HIGH
+07-12-2026 09:30,worker2.jpg,4,0,0,0,100,LOW
+08-12-2026 10:45,Careless worker at construction site without wearing helmet. ??? (2174325067) - ???????.jpg,1,1,0,1,94,LOW
+09-12-2026 11:30,construction.jpg,1,0,0,0,100,LOW
+10-12-2026 14:00,Designer.png,4,3,4,7,66,MEDIUM
+11-12-2026 09:30,Designer (1).png,4,2,4,6,72,MEDIUM
